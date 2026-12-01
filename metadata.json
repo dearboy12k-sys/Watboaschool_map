@@ -1,0 +1,6 @@
+{
+  "name": "Interactive 3D School Map - โรงเรียนหวัดบ่อ(นันทวิทยา)นครปากเกร็ด ๑",
+  "description": "แผนที่โรงเรียน 3 มิติแบบโต้ตอบได้ สไตล์ Low-Poly สีสันสดใส พร้อมระบบกลางวัน-กลางคืน และป้ายชื่ออาคารภาษาไทย",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
